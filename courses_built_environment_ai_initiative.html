@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Courses — Built Environment AI Initiative</title>
+<meta name="description" content="Small-cohort online courses from the Built Environment AI Initiative. Hands-on workflows for BIM data structuring, Dynamo and Python automation, and verifiable AI.">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF0F5;--linen:#E4E8F1;--line:#DADFEA;--ink:#0B0D14;--mute:#5B6170;
+  --terra:#2230E8;--terra-ink:#1B27C4;--sage:#A9B2F5;--sage-ink:#1B27C4;
+  --orange:#F26A21;--card:#FFFFFF;
+  --sans:'Hanken Grotesk',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.22,.61,.36,1);--fast:.25s;--mid:.35s;--slow:.5s;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+.mono{font:500 .76rem/1.4 var(--mono);letter-spacing:.01em}
+h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1.03}
+h1{font-size:clamp(2.65rem,6vw,4.95rem)}
+h2{font-size:clamp(2rem,4.2vw,3.1rem)}
+h3{font-size:1.3rem;letter-spacing:-.02em;line-height:1.2}
+p{color:var(--mute)}
+section{padding:clamp(56px,8vw,104px) 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.head p{max-width:44ch}
+.pill{display:inline-block;font:500 .74rem var(--mono);padding:5px 12px;border-radius:99px;background:rgba(34,48,232,.14);color:var(--terra-ink);white-space:nowrap}
+.pill.s{background:rgba(34,48,232,.08);color:var(--sage-ink)}
+.pill.o{background:var(--orange);color:#fff}
+
+/* Sticky frosted navigation matching built-environment-ai.org */
+.nav{position:sticky;top:calc(12px + env(safe-area-inset-top,0px));z-index:50;margin:12px auto 0;max-width:1180px;width:calc(100% - 32px);background:color-mix(in srgb,var(--card) 92%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:10px 12px 10px 18px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none;margin-right:auto}
+.brand img{width:40px;height:40px;flex:none;border-radius:10px}
+.brand b{font-size:1rem;font-weight:600;letter-spacing:-.02em;display:block;line-height:1.1}
+.brand small{font:400 .66rem var(--mono);color:var(--mute);display:block}
+.nav nav{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.nav nav a{font-size:.92rem;color:var(--mute);text-decoration:none}
+.nav nav a:hover{color:var(--ink)}
+.nav-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:12px 20px;border-radius:12px;font:600 .92rem var(--sans);text-decoration:none;border:0;cursor:pointer;background:var(--terra);color:#fff}
+.btn:hover{background:var(--terra-ink)}
+.btn.ghost{background:rgba(34,48,232,.14);color:var(--terra-ink)}
+.btn.ghost:hover{background:rgba(34,48,232,.26)}
+.btn.sm{padding:9px 14px;font-size:.84rem;border-radius:10px}
+
+/* Language segmented switch */
+.lang-seg{display:inline-flex;background:var(--linen);padding:3px;border-radius:10px;border:1px solid var(--line)}
+.lang-seg button{font:600 .74rem var(--mono);padding:6px 10px;border-radius:7px;border:0;background:transparent;color:var(--mute);cursor:pointer}
+.lang-seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.lang-seg button[aria-pressed="false"]:hover{color:var(--ink)}
+
+/* Hero & Interactive Stage */
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(60px,8vw,100px)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.08fr;gap:clamp(32px,5vw,64px);align-items:center}
+.hero h1{margin:18px 0 0}
+.rule{width:52px;height:2px;background:var(--orange);margin:28px 0}
+.hero .lede{font-size:1.08rem;max-width:35em}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.stage{position:relative;min-height:520px}
+.panel{position:absolute;inset:50px 90px 60px 0;background:var(--terra);border-radius:28px;overflow:hidden}
+.panel svg{position:absolute;left:50%;top:50%;width:92%;max-width:340px;transform:translate(-50%,-50%)}
+.float{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:0 10px 30px rgba(11,13,20,.10)}
+.fa{top:0;right:0;width:302px}
+.fb{left:28px;bottom:0;width:270px}
+.chip{position:absolute;right:0;bottom:24px;background:var(--ink);color:var(--bg);font:500 .78rem var(--mono);padding:14px 18px;border-radius:14px}
+.seg{display:flex;flex-wrap:wrap;gap:5px}
+.seg button{font:600 .74rem var(--sans);padding:6px 10px;border-radius:8px;border:0;background:var(--linen);color:var(--mute);cursor:pointer}
+.seg button[aria-pressed="true"],.seg button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.metrics b{display:block;font-size:1.05rem;letter-spacing:-.025em;line-height:1.15}
+.metrics span{font-size:.68rem;color:var(--mute);line-height:1.2;display:block;margin-top:2px}
+.fa .cap{font-size:.77rem;margin-top:10px;line-height:1.42;min-height:4.4em}
+.fb h4{font-size:.98rem;font-weight:600;letter-spacing:-.02em;margin-top:8px;line-height:1.28}
+
+/* Section 01: Invitation & Questions (.call) */
+.call{--oi:#C4500F;display:grid;grid-template-columns:1.1fr 1fr;gap:14px;align-items:stretch}
+.frame,.call .qs li{border:1px solid rgba(242,106,33,.5);background:transparent;border-radius:20px}
+.frame{padding:clamp(24px,3vw,36px)}
+.notch{display:inline-block;font:500 .74rem var(--mono);padding:5px 12px;border-radius:99px;background:rgba(242,106,33,.12);color:var(--oi);margin-bottom:18px}
+.frame h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:0 0 12px}
+
+.apply-form{margin-top:22px;display:grid;gap:12px}
+.apply-row{display:grid;grid-template-columns:1.15fr .85fr;gap:10px}
+.field{display:flex;flex-direction:column;gap:5px}
+.field label{font:500 .74rem var(--mono);color:var(--ink)}
+.field input,.field select{width:100%;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px;font:400 .92rem var(--sans);color:var(--ink)}
+.field input:focus,.field select:focus{border-color:var(--terra);outline:none}
+.apply-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:4px}
+#applyMsg{font-size:.86rem;color:var(--terra-ink);margin-top:4px;min-height:1.4em;line-height:1.45}
+
+.call .qs{margin:0;border:0;list-style:none;display:grid;gap:12px}
+.call .qs li{display:block;padding:0;overflow:hidden}
+.qh{width:100%;display:grid;grid-template-columns:38px 1fr auto;gap:6px;align-items:center;padding:18px 20px;background:none;border:0;font:500 .96rem/1.4 var(--sans);color:var(--ink);cursor:pointer;text-align:left}
+.qh:hover{background:rgba(242,106,33,.05)}
+.qh .mono{color:var(--oi);font-size:.84rem}
+.pm{color:var(--oi);font:500 1.2rem/1 var(--mono);transition:transform var(--mid) var(--ease)}
+.qs li.open .pm{transform:rotate(45deg)}
+.qp{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows var(--mid) var(--ease),visibility 0s var(--mid)}
+.qs li.open .qp{grid-template-rows:1fr;visibility:visible;transition-delay:0s}
+.qin{overflow:hidden;min-height:0}
+.qbody{padding:0 20px 20px 64px}
+.qfull{color:var(--ink);font-weight:500;margin-bottom:12px;line-height:1.45}
+.mcs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.mc{font:600 .74rem var(--sans);padding:6px 12px;border-radius:99px;border:1px solid rgba(34,48,232,.28);background:transparent;color:var(--ink);cursor:pointer}
+.mc:hover{background:rgba(34,48,232,.06)}
+.mc[aria-pressed="true"]{background:var(--terra);color:#fff;border-color:var(--terra)}
+.bar2{height:6px;border-radius:9px;background:var(--linen);margin:14px 0 8px;overflow:hidden}
+.bar2 i{display:block;height:100%;width:0;background:var(--terra);border-radius:9px;transition:width .35s}
+.mn{font-size:.85rem;color:var(--mute);min-height:2.7em;line-height:1.45}
+.qbody input[type=range]{width:100%;accent-color:var(--terra);margin:6px 0 0}
+.ill{font:400 .68rem var(--mono);color:var(--mute);opacity:.85;display:inline-block;margin-top:6px}
+
+/* Section 02: Three Core Pillars (.cards) */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:14px}
+.card .art{background:var(--linen);border-radius:14px;height:150px;display:grid;place-items:center;margin-bottom:16px}
+.card .art svg{width:70%;height:auto;max-height:120px}
+.card .in{padding:0 8px 10px}
+.card .mono{color:var(--terra-ink)}
+.card h3{margin:6px 0 8px}
+.card .in p{font-size:.93rem}
+
+/* Section 03: Format & Workspace (.band + .cols + .rows) */
+.band{background:var(--linen);border-radius:32px;padding:clamp(24px,4vw,48px)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.rows{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;background:var(--card);padding:16px 18px;border-radius:16px;text-decoration:none;border:1px solid var(--line)}
+.row .mono{color:var(--terra-ink)}
+.row b{font-weight:600;letter-spacing:-.02em;font-size:1.02rem;line-height:1.35;display:block}
+.row span.d{display:block;font-weight:400;color:var(--mute);font-size:.88rem;margin-top:2px;letter-spacing:0;line-height:1.45}
+
+/* Gated Student Portal Modal */
+.modal-backdrop{position:fixed;inset:0;z-index:80;background:rgba(11,13,20,.48);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:grid;place-items:center;padding:16px}
+.modal-backdrop[hidden]{display:none!important}
+.modal-box{background:var(--card);border:1px solid var(--line);border-radius:24px;max-width:490px;width:100%;padding:clamp(22px,4vw,32px);box-shadow:0 24px 60px rgba(11,13,20,.18);position:relative}
+.modal-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.modal-close{background:var(--linen);border:0;width:34px;height:34px;border-radius:10px;font:600 1rem var(--mono);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.modal-close:hover{background:var(--ink);color:var(--bg)}
+.modal-box h3{font-size:1.55rem;margin-bottom:8px}
+.modal-box p{font-size:.93rem;margin-bottom:16px}
+.portal-form{display:grid;gap:10px}
+.portal-form input{width:100%;padding:12px 14px;background:var(--bg);border:1px solid var(--line);border-radius:12px;font:400 .92rem var(--sans);color:var(--ink)}
+.portal-form input:focus{border-color:var(--terra);outline:none}
+.portal-note{margin-top:12px;padding:12px 14px;border-radius:12px;background:rgba(242,106,33,.10);border:1px solid rgba(242,106,33,.35);font-size:.85rem;color:var(--ink);line-height:1.45}
+.unlocked-grid{display:grid;gap:8px;margin-top:12px}
+.dl-card{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;background:var(--linen);border:1px solid var(--line);border-radius:12px}
+.dl-card b{font:600 .86rem var(--mono);display:block;color:var(--ink)}
+.dl-card span{font-size:.78rem;color:var(--mute);display:block}
+.dl-status{font-size:.82rem;color:var(--terra-ink);margin-top:8px;min-height:1.2em}
+
+/* Footer matching built-environment-ai.org */
+[hidden]{display:none!important}
+footer{background:var(--card);color:var(--mute);border:1px solid var(--line);border-bottom:0;border-radius:28px 28px 0 0;width:calc(100% - 32px);max-width:1180px;margin:clamp(24px,4vw,56px) auto 0;padding-top:clamp(36px,5vw,56px);overflow:hidden}
+.ftop{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+footer h3{color:var(--ink);font-size:1.3rem;margin-bottom:8px}
+.sub{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.sub input{flex:1 1 240px;max-width:400px;margin:0;padding:13px 16px;background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:12px}
+.sub input:focus{border-color:var(--terra);outline:none}
+.sub .btn{padding:13px 22px}
+#subMsg{font-size:.84rem;margin-top:10px;min-height:1.3em}
+.fcols{display:flex;gap:56px}
+.fcols .mono{color:var(--mute);margin-bottom:14px;display:block}
+.fcols a,.fcols button{display:block;color:var(--ink);text-decoration:none;margin-bottom:12px;font-size:.96rem;background:none;border:0;font-family:var(--sans);cursor:pointer;text-align:left;padding:0}
+.fcols a:hover,.fcols button:hover{color:var(--terra)}
+.fbar{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:36px;padding:20px 0;color:var(--mute)}
+.word{display:block;width:62%;min-width:260px;height:auto;margin-top:4px;margin-bottom:-1%}
+.word text{font:700 150px/1 var(--sans);letter-spacing:-.04em;fill:var(--terra)}
+
+/* Motion & Micro-interactions matching main site */
+a,.btn,.seg button,.lang-seg button,.mc,.qh,.sub input,.field input,.field select,.qs li,.card,.row,.dl-card{transition:color var(--fast) var(--ease),background-color var(--fast) var(--ease),border-color var(--fast) var(--ease),box-shadow var(--mid) var(--ease),transform var(--mid) var(--ease),background-size var(--mid) var(--ease)}
+.nav nav a,.fcols a,.fcols button{background:linear-gradient(currentColor,currentColor) left bottom/0 1px no-repeat}
+.fcols a,.fcols button{width:fit-content}
+.nav nav a:hover,.nav nav a:focus-visible,.fcols a:hover,.fcols a:focus-visible,.fcols button:hover,.fcols button:focus-visible{background-size:100% 1px}
+.seg button[aria-pressed="false"]:hover{color:var(--ink)}
+.qs li:hover,.qs li.open{border-color:var(--orange)}
+@media(hover:hover){
+  .card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(11,13,20,.07);border-color:var(--sage)}
+  .row:hover,.dl-card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(11,13,20,.06);border-color:var(--terra)}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(11,13,20,.10)}
+}
+.btn:active{transform:translateY(1px);box-shadow:none;transition-duration:.08s}
+.seg button:active,.lang-seg button:active,.mc:active{transform:translateY(1px);transition-duration:.08s}
+.rv{opacity:0}
+.rv.rv-in{animation:rv var(--slow) var(--ease) var(--d,0ms) both}
+@keyframes rv{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+.nav{transition:background-color var(--slow) var(--ease),border-color var(--slow) var(--ease),-webkit-backdrop-filter var(--slow) var(--ease),backdrop-filter var(--slow) var(--ease)}
+.nav nav a,.brand small{transition:color var(--mid) var(--ease),background-size var(--mid) var(--ease)}
+.nav.scrolled{background:color-mix(in srgb,var(--card) 62%,transparent);border-color:color-mix(in srgb,var(--line) 60%,transparent);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px)}
+.nav.scrolled nav a,.nav.scrolled .brand small{color:color-mix(in srgb,var(--mute) 40%,var(--ink))}
+.nav.scrolled nav a:hover{color:var(--ink)}
+
+@media(max-width:940px){
+  .hero .wrap,.cards,.call,.cols{grid-template-columns:1fr}
+  .stage{min-height:500px;max-width:560px;width:100%;margin:0 auto}
+}
+@media(max-width:640px){
+  .stage{min-height:540px}
+  .panel{inset:136px 16px 96px 0}
+  .fa{width:100%;position:relative;margin-bottom:14px}
+  .fb{left:0;width:calc(100% - 20px)}
+  .chip{bottom:auto;top:150px;right:0}
+  .apply-row{grid-template-columns:1fr}
+  .qbody{padding:0 16px 18px 18px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .card:hover,.row:hover,.dl-card:hover,.btn:hover,.btn:active,.seg button:active,.mc:active{transform:none}
+  .rv{opacity:1}
+}
+@media(prefers-reduced-transparency:reduce){.nav.scrolled{background:var(--card)}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Built Environment AI Initiative Courses">
+    <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40' fill='none'%3E%3Crect width='40' height='40' rx='10' fill='%23E4E8F1'/%3E%3Cpolygon points='20,7 32,13.5 20,20 8,13.5' fill='%232230E8' stroke='%230B0D14' stroke-width='1.3' stroke-linejoin='round'/%3E%3Cpolygon points='8,13.5 20,20 20,33 8,26.5' fill='%23FFFFFF' stroke='%230B0D14' stroke-width='1.3' stroke-linejoin='round'/%3E%3Cpolygon points='20,20 32,13.5 32,26.5 20,33' fill='%23A9B2F5' stroke='%230B0D14' stroke-width='1.3' stroke-linejoin='round'/%3E%3Ccircle cx='20' cy='13.5' r='2.3' fill='%23F26A21'/%3E%3C/svg%3E" width="40" height="40" alt="">
+    <span><b>Built Environment AI Initiative</b><small>courses.built-environment-ai.org</small></span>
+  </a>
+
+  <nav aria-label="Primary">
+    <a href="#focus" data-i18n="nav_focus">Focus</a>
+    <a href="#format" data-i18n="nav_format">Format</a>
+    <a href="#apply" data-i18n="nav_apply">Apply</a>
+    <a href="https://built-environment-ai.org" target="_blank" rel="noopener" data-i18n="nav_main">Main site ↗</a>
+  </nav>
+
+  <div class="nav-actions">
+    <div class="lang-seg" role="group" aria-label="Language switch">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+    </div>
+    <button type="button" class="btn" id="openPortalNav" data-i18n="nav_portal">Student Portal</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="pill" data-i18n="hero_pill1">Sheet 00 — Training</span>
+        <span class="pill s" data-i18n="hero_pill2">Applied Workshops · BIM, Python &amp; AI</span>
+        <h1 data-i18n="hero_h1">Hands-on workflows for computational architecture.</h1>
+        <div class="rule"></div>
+        <p class="lede" data-i18n="hero_lede1">Small-cohort online courses from the <b style="color:var(--ink)">Built Environment AI Initiative</b>. We teach architects and BIM practitioners how to structure building data, automate Revit with Dynamo and Python, and build transparent, verifiable AI workflows.</p>
+        <p class="lede" style="margin-top:14px" data-i18n="hero_lede2">The upcoming cohort schedule and detailed curriculum are currently in preparation and are shared directly with admitted applicants. Express your interest below to receive the programme brief once released.</p>
+        <div class="ctas">
+          <a class="btn" href="#apply" data-i18n="hero_cta1">Request an invitation</a>
+          <button type="button" class="btn ghost" id="openPortalHero" data-i18n="hero_cta2">Student Portal</button>
+        </div>
+        <p class="mono" style="color:var(--mute);margin-top:22px" data-i18n="hero_status">Cohort — <b style="color:var(--ink)">In preparation</b> &nbsp;·&nbsp; Format — <b style="color:var(--ink)">Live online &amp; code labs</b></p>
+      </div>
+
+      <div class="stage">
+        <div class="panel">
+          <svg id="iso" viewBox="0 0 340 260" role="img" aria-label="Isometric three-tier BIM, Dynamo, and AI verification stack"></svg>
+        </div>
+
+        <div class="float fa">
+          <div class="seg" id="isoSeg" role="group" aria-label="Workflow layer">
+            <button type="button" data-m="0" aria-pressed="true" data-i18n="seg_0">01 BIM Data</button>
+            <button type="button" data-m="1" aria-pressed="false" data-i18n="seg_1">02 Dynamo + Py</button>
+            <button type="button" data-m="2" aria-pressed="false" data-i18n="seg_2">03 Audit &amp; AI</button>
+          </div>
+          <div class="metrics" aria-live="polite">
+            <div><b id="m1">RVT 2027</b><span id="l1" data-i18n="lbl_1">BIM Schema</span></div>
+            <div><b id="m2">PythonNet3</b><span id="l2" data-i18n="lbl_2">Clean Scripts</span></div>
+            <div><b id="m3">Verifiable</b><span id="l3" data-i18n="lbl_3">Human-in-Loop</span></div>
+          </div>
+          <p class="cap" id="isoNote"></p>
+          <p class="mono" style="color:var(--mute);margin-top:6px;font-size:.68rem" data-i18n="stage_hint">Select a tier to inspect the workflow.</p>
+        </div>
+
+        <div class="float fb">
+          <span class="pill s" data-i18n="fb_pill">Applied · Revit 2027</span>
+          <h4 data-i18n="fb_text">From clean BIM parameters to deterministic Python &amp; AI tools.</h4>
+        </div>
+
+        <div class="chip">cohort.register("interest")</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 01: INVITATION & QUESTIONS (#apply) -->
+  <section id="apply" style="padding-top:20px">
+    <div class="wrap">
+      <div class="call">
+        <div class="frame">
+          <span class="notch" data-i18n="notch">Cohort 01 · In preparation</span>
+          <h2 data-i18n="apply_h2">Request the programme brief.</h2>
+          <p data-i18n="apply_p">Cohorts are kept intentionally small so every participant works directly on real BIM models and scripts. Leave your email and background to receive the full curriculum and dates first.</p>
+
+          <form class="apply-form" id="applyForm">
+            <div class="apply-row">
+              <div class="field">
+                <label for="applyEmail" data-i18n="lbl_email">Email</label>
+                <input id="applyEmail" type="email" required placeholder="you@studio-or-university.org" autocomplete="email">
+              </div>
+              <div class="field">
+                <label for="applyRole" data-i18n="lbl_role">Background</label>
+                <select id="applyRole">
+                  <option value="Architect / Designer" data-i18n="role_0">Architect / Designer</option>
+                  <option value="BIM Coordinator / Engineer" data-i18n="role_1">BIM Coordinator / Engineer</option>
+                  <option value="Researcher / Graduate Student" data-i18n="role_2">Researcher / Graduate Student</option>
+                </select>
+              </div>
+            </div>
+            <div class="apply-actions">
+              <button type="submit" class="btn" data-i18n="apply_btn">Join interest list</button>
+              <a class="btn ghost" href="mailto:contact@built-environment-ai.org?subject=Courses%20%E2%80%94%20Built%20Environment%20AI%20Initiative" data-i18n="apply_mail">Write directly ↗</a>
+            </div>
+            <p id="applyMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <ul class="qs">
+          <li class="open">
+            <button class="qh" type="button" aria-expanded="true" aria-controls="qp1">
+              <span class="mono">Q1</span>
+              <span data-i18n="q1_short">What the course covers</span>
+              <span class="pm" aria-hidden="true">+</span>
+            </button>
+            <div class="qp" id="qp1">
+              <div class="qin">
+                <div class="qbody">
+                  <p class="qfull" data-i18n="q1_full">Detailed curriculum and dates are sent directly to registered applicants before enrollment opens.</p>
+                  <div class="mcs" id="w1">
+                    <button class="mc" type="button" data-k="0" aria-pressed="true" data-i18n="q1_b0">BIM Data</button>
+                    <button class="mc" type="button" data-k="1" aria-pressed="false" data-i18n="q1_b1">Dynamo &amp; Python</button>
+                    <button class="mc" type="button" data-k="2" aria-pressed="false" data-i18n="q1_b2">AI &amp; Auditing</button>
+                  </div>
+                  <p class="mn" id="n1" aria-live="polite"></p>
+                  <span class="ill" data-i18n="q1_foot">Programme brief · Issued upon review</span>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <button class="qh" type="button" aria-expanded="false" aria-controls="qp2">
+              <span class="mono">Q2</span>
+              <span data-i18n="q2_short">Prerequisites &amp; setup</span>
+              <span class="pm" aria-hidden="true">+</span>
+            </button>
+            <div class="qp" id="qp2">
+              <div class="qin">
+                <div class="qbody">
+                  <p class="qfull" data-i18n="q2_full">Move the slider to match your current computational background:</p>
+                  <input type="range" id="r2" min="0" max="2" value="0" aria-label="Experience level">
+                  <div class="bar2"><i id="b2"></i></div>
+                  <p class="mn" id="n2" aria-live="polite"></p>
+                  <span class="ill" data-i18n="q2_foot">Workstation: Standard laptop · Revit 2027 + Python</span>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <button class="qh" type="button" aria-expanded="false" aria-controls="qp3">
+              <span class="mono">Q3</span>
+              <span data-i18n="q3_short">Materials &amp; workspace</span>
+              <span class="pm" aria-hidden="true">+</span>
+            </button>
+            <div class="qp" id="qp3">
+              <div class="qin">
+                <div class="qbody">
+                  <p class="qfull" data-i18n="q3_full">How cohort resources and templates are distributed:</p>
+                  <p class="mn" data-i18n="q3_ans">Admitted participants receive access to the gated Student Portal containing illustrated method sheets, clean Revit starter templates, Dynamo graphs, and modular Python scripts for every session.</p>
+                  <span class="ill" data-i18n="q3_foot">Student Portal · Unlocked for admitted cohort</span>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 02: THREE CORE PILLARS (#focus) -->
+  <section id="focus" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <span class="pill" data-i18n="s1_pill">Sheet 01 — Focus</span>
+          <h2 style="margin-top:14px" data-i18n="s1_h2">Three core pillars</h2>
+        </div>
+        <p data-i18n="s1_p">A focused progression from structured building information to auditable automation and explainable machine learning.</p>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <div class="art">
+            <svg viewBox="0 0 160 100" fill="none" aria-hidden="true">
+              <polygon points="80,16 124,38 80,60 36,38" fill="#2230E8" stroke="#0B0D14" stroke-width="1.3" stroke-linejoin="round"/>
+              <polygon points="36,38 80,60 80,88 36,66" fill="#FFFFFF" stroke="#0B0D14" stroke-width="1.3" stroke-linejoin="round"/>
+              <polygon points="80,60 124,38 124,66 80,88" fill="#A9B2F5" stroke="#0B0D14" stroke-width="1.3" stroke-linejoin="round"/>
+              <circle cx="80" cy="38" r="4" fill="#F26A21"/>
+            </svg>
+          </div>
+          <div class="in">
+            <span class="mono">01</span>
+            <h3 data-i18n="c1_h3">Structured BIM data</h3>
+            <p data-i18n="c1_p">Clean parameter schemas, schedules, and model hygiene in Revit so building geometry becomes reliable, queryable data before any automation touches it.</p>
+            <span class="pill" style="margin-top:12px" data-i18n="c1_tag">Revit · Schemas</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="art">
+            <svg viewBox="0 0 160 100" fill="none" aria-hidden="true">
+              <rect x="14" y="40" width="34" height="20" rx="10" fill="#0B0D14"/>
+              <rect x="66" y="34" width="34" height="32" rx="9" fill="#2230E8"/>
+              <g stroke="#A9B2F5" stroke-width="5" stroke-linecap="round">
+                <path d="M114 34h34M114 50h24M114 66h14"/>
+              </g>
+              <path d="M48 50h18" stroke="#0B0D14"/>
+            </svg>
+          </div>
+          <div class="in">
+            <span class="mono">02</span>
+            <h3 data-i18n="c2_h3">Dynamo &amp; Python automation</h3>
+            <p data-i18n="c2_p">Moving beyond tangled visual graphs into readable PythonNet3 nodes and lightweight scripts that run deterministically on a standard laptop.</p>
+            <span class="pill" style="margin-top:12px" data-i18n="c2_tag">Dynamo · Python</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="art">
+            <svg viewBox="0 0 160 100" fill="none" aria-hidden="true">
+              <path d="M10 60C40 40 60 70 90 52S130 44 150 50" stroke="#2230E8" stroke-width="3"/>
+              <path d="M10 60C40 40 60 70 90 52S130 44 150 50V78H10z" fill="#2230E8" opacity=".12"/>
+              <path d="M104 20v66" stroke="#0B0D14" stroke-dasharray="3 3"/>
+              <circle cx="104" cy="50" r="6" fill="#F26A21"/>
+            </svg>
+          </div>
+          <div class="in">
+            <span class="mono">03</span>
+            <h3 data-i18n="c3_h3">Transparent AI &amp; auditing</h3>
+            <p data-i18n="c3_p">Connecting LLMs and interpretable machine learning to BIM schedules and energy workflows—with deterministic checks so the architect stays in control.</p>
+            <span class="pill" style="margin-top:12px" data-i18n="c3_tag">AI · Verification</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 03: FORMAT & WORKSPACE (#format) -->
+  <section id="format" style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <div class="head">
+          <div>
+            <span class="pill" data-i18n="s2_pill">Sheet 02 — Format</span>
+            <h2 style="margin-top:14px" data-i18n="s2_h2">How the cohort runs</h2>
+          </div>
+          <p data-i18n="s2_p">Built for working architects, BIM coordinators, and researchers. Full dates and session details are issued to admitted applicants.</p>
+        </div>
+
+        <div class="cols">
+          <div>
+            <h3 data-i18n="col1_h3">In preparation</h3>
+            <p class="mono" style="margin:4px 0 12px" data-i18n="col1_sub">Shared upon admission</p>
+            <div class="rows">
+              <div class="row">
+                <span class="mono">Brief</span>
+                <div>
+                  <b data-i18n="r1_b">Detailed curriculum &amp; calendar</b>
+                  <span class="d" data-i18n="r1_d">Full session breakdown, schedule, and registration details sent directly to registered applicants.</span>
+                </div>
+                <span aria-hidden="true"></span>
+              </div>
+              <div class="row">
+                <span class="mono">Labs</span>
+                <div>
+                  <b data-i18n="r2_b">Guided live sessions</b>
+                  <span class="d" data-i18n="r2_d">Hands-on walkthroughs building real Revit, Dynamo, and Python tools from scratch.</span>
+                </div>
+                <span aria-hidden="true"></span>
+              </div>
+              <div class="row">
+                <span class="mono">Review</span>
+                <div>
+                  <b data-i18n="r3_b">Applied capstone check</b>
+                  <span class="d" data-i18n="r3_d">Individual feedback on a practical automation or AI workflow tailored to your practice.</span>
+                </div>
+                <span aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 data-i18n="col2_h3">Student workspace</h3>
+            <p class="mono" style="margin:4px 0 12px" data-i18n="col2_sub">Gated · Admitted cohort</p>
+            <div class="rows">
+              <div class="row">
+                <span class="mono">PDF</span>
+                <div>
+                  <b data-i18n="r4_b">Illustrated method sheets</b>
+                  <span class="d" data-i18n="r4_d">Step-by-step architectural and technical notes for every session.</span>
+                </div>
+                <span aria-hidden="true"></span>
+              </div>
+              <div class="row">
+                <span class="mono">RVT</span>
+                <div>
+                  <b data-i18n="r5_b">Clean Revit &amp; Dynamo starter files</b>
+                  <span class="d" data-i18n="r5_d">Structured reference models and PythonNet3 templates ready to inspect.</span>
+                </div>
+                <span aria-hidden="true"></span>
+              </div>
+              <div class="row">
+                <span class="mono">PY</span>
+                <div>
+                  <b data-i18n="r6_b">Reproducible Python scripts</b>
+                  <span class="d" data-i18n="r6_d">Modular code for schedule auditing, data extraction, and interpretable ML.</span>
+                </div>
+                <span aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER IDENTICAL TO built-environment-ai.org -->
+<footer>
+  <div class="wrap">
+    <div class="ftop">
+      <div>
+        <h3 data-i18n="ft_h3">Course updates by email</h3>
+        <p data-i18n="ft_p">One email when cohort dates open or a programme brief is issued. Nothing else.</p>
+        <form class="sub" id="sub">
+          <label class="sr" for="subEmail" style="position:absolute;left:-9999px">Email</label>
+          <input id="subEmail" type="email" required placeholder="you@university.edu" autocomplete="email">
+          <button class="btn" type="submit" data-i18n="ft_btn">Subscribe</button>
+        </form>
+        <p id="subMsg" role="status"></p>
+      </div>
+      <div class="fcols">
+        <div>
+          <span class="mono" data-i18n="ft_col1">Initiative</span>
+          <a href="#focus" data-i18n="nav_focus">Focus</a>
+          <a href="#format" data-i18n="nav_format">Format</a>
+          <a href="#apply" data-i18n="nav_apply">Apply</a>
+          <a href="https://built-environment-ai.org" target="_blank" rel="noopener" data-i18n="nav_main">Main site ↗</a>
+        </div>
+        <div>
+          <span class="mono" data-i18n="ft_col2">Contact</span>
+          <a href="mailto:contact@built-environment-ai.org" data-i18n="ft_mail">Email the initiative</a>
+          <a href="https://github.com/built-environment-ai" target="_blank" rel="noopener">GitHub ↗</a>
+          <button type="button" id="openPortalFoot" data-i18n="nav_portal">Student Portal</button>
+        </div>
+      </div>
+    </div>
+    <div class="fbar mono">
+      <span>© <span id="yr">2026</span> Built Environment AI Initiative · courses.built-environment-ai.org</span>
+      <span data-i18n="ft_tagline">Open by default · Human-authored architecture</span>
+    </div>
+  </div>
+  <div class="wrap">
+    <svg class="word" viewBox="0 0 1100 125" role="img" aria-label="Built Environment AI">
+      <text x="0" y="128" textLength="1100" lengthAdjust="spacing">Built Environment AI</text>
+    </svg>
+  </div>
+</footer>
+
+<!-- GATED STUDENT PORTAL MODAL -->
+<div class="modal-backdrop" id="portalModal" hidden role="dialog" aria-modal="true" aria-labelledby="portalTitle">
+  <div class="modal-box">
+    <div class="modal-top">
+      <span class="pill" data-i18n="m_pill">Cohort Workspace · Gated</span>
+      <button type="button" class="modal-close" id="closePortalBtn" aria-label="Close">✕</button>
+    </div>
+    <h3 id="portalTitle" data-i18n="m_h3">Student Portal</h3>
+    <p data-i18n="m_p">Enter your registered cohort email address to access method sheets, Revit starter files, and Python scripts.</p>
+
+    <form class="portal-form" id="portalForm">
+      <input type="text" id="portalInput" required placeholder="you@studio-or-university.org" autocomplete="email">
+      <button type="submit" class="btn" data-i18n="m_btn">Verify &amp; Enter Workspace</button>
+    </form>
+
+    <div class="portal-note" id="portalNote" hidden></div>
+
+    <div id="portalUnlocked" hidden>
+      <p class="mono" style="color:var(--terra-ink);margin:14px 0 6px" data-i18n="m_ok">Access verified · Cohort 01 Workspace</p>
+      <div class="unlocked-grid">
+        <div class="dl-card">
+          <div>
+            <b>01_BIM_Schema_Guide.pdf</b>
+            <span data-i18n="dl1_desc">Parameter hygiene &amp; schedule structuring</span>
+          </div>
+          <button type="button" class="btn ghost sm dl-btn" data-file="01_BIM_Schema_Guide.pdf" data-i18n="dl_btn">Download ↓</button>
+        </div>
+        <div class="dl-card">
+          <div>
+            <b>02_Revit2027_Starter.rvt</b>
+            <span data-i18n="dl2_desc">Reference architectural model &amp; shared parameters</span>
+          </div>
+          <button type="button" class="btn ghost sm dl-btn" data-file="02_Revit2027_Starter.rvt" data-i18n="dl_btn">Download ↓</button>
+        </div>
+        <div class="dl-card">
+          <div>
+            <b>03_Schedule_Audit_Agent.py</b>
+            <span data-i18n="dl3_desc">PythonNet3 deterministic model audit template</span>
+          </div>
+          <button type="button" class="btn ghost sm dl-btn" data-file="03_Schedule_Audit_Agent.py" data-i18n="dl_btn">Download ↓</button>
+        </div>
+      </div>
+      <p class="dl-status" id="dlStatus" role="status"></p>
+    </div>
+
+    <div style="margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <span class="mono" style="color:var(--mute)" data-i18n="m_foot">Not enrolled yet?</span>
+      <a href="#apply" class="btn ghost sm" id="jumpApplyBtn" data-i18n="m_jump">Request the programme brief →</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+  $('#yr').textContent=new Date().getFullYear();
+
+  var lang='en';
+  var state={m:0,q1:0,q2:0};
+
+  var I18N={
+    en:{
+      nav_focus:'Focus',
+      nav_format:'Format',
+      nav_apply:'Apply',
+      nav_main:'Main site ↗',
+      nav_portal:'Student Portal',
+      hero_pill1:'Sheet 00 — Training',
+      hero_pill2:'Applied Workshops · BIM, Python & AI',
+      hero_h1:'Hands-on workflows for computational architecture.',
+      hero_lede1:'Small-cohort online courses from the <b style="color:var(--ink)">Built Environment AI Initiative</b>. We teach architects and BIM practitioners how to structure building data, automate Revit with Dynamo and Python, and build transparent, verifiable AI workflows.',
+      hero_lede2:'The upcoming cohort schedule and detailed curriculum are currently in preparation and are shared directly with admitted applicants. Express your interest below to receive the programme brief once released.',
+      hero_cta1:'Request an invitation',
+      hero_cta2:'Student Portal',
+      hero_status:'Cohort — <b style="color:var(--ink)">In preparation</b> &nbsp;·&nbsp; Format — <b style="color:var(--ink)">Live online &amp; code labs</b>',
+      seg_0:'01 BIM Data',
+      seg_1:'02 Dynamo + Py',
+      seg_2:'03 Audit & AI',
+      lbl_1:'BIM Schema',
+      lbl_2:'Clean Scripts',
+      lbl_3:'Human-in-Loop',
+      stage_hint:'Select a tier to inspect the workflow.',
+      fb_pill:'Applied · Revit 2027',
+      fb_text:'From clean BIM parameters to deterministic Python & AI tools.',
+      notch:'Cohort 01 · In preparation',
+      apply_h2:'Request the programme brief.',
+      apply_p:'Cohorts are kept intentionally small so every participant works directly on real BIM models and scripts. Leave your email and background to receive the full curriculum and dates first.',
+      lbl_email:'Email',
+      lbl_role:'Background',
+      role_0:'Architect / Designer',
+      role_1:'BIM Coordinator / Engineer',
+      role_2:'Researcher / Graduate Student',
+      apply_btn:'Join interest list',
+      apply_mail:'Write directly ↗',
+      q1_short:'What the course covers',
+      q1_full:'Detailed curriculum and dates are sent directly to registered applicants before enrollment opens.',
+      q1_b0:'BIM Data',
+      q1_b1:'Dynamo & Python',
+      q1_b2:'AI & Auditing',
+      q1_foot:'Programme brief · Issued upon review',
+      q2_short:'Prerequisites & setup',
+      q2_full:'Move the slider to match your current computational background:',
+      q2_foot:'Workstation: Standard laptop · Revit 2027 + Python',
+      q3_short:'Materials & workspace',
+      q3_full:'How cohort resources and templates are distributed:',
+      q3_ans:'Admitted participants receive access to the gated Student Portal containing illustrated method sheets, clean Revit starter templates, Dynamo graphs, and modular Python scripts for every session.',
+      q3_foot:'Student Portal · Unlocked for admitted cohort',
+      s1_pill:'Sheet 01 — Focus',
+      s1_h2:'Three core pillars',
+      s1_p:'A focused progression from structured building information to auditable automation and explainable machine learning.',
+      c1_h3:'Structured BIM data',
+      c1_p:'Clean parameter schemas, schedules, and model hygiene in Revit so building geometry becomes reliable, queryable data before any automation touches it.',
+      c1_tag:'Revit · Schemas',
+      c2_h3:'Dynamo & Python automation',
+      c2_p:'Moving beyond tangled visual graphs into readable PythonNet3 nodes and lightweight scripts that run deterministically on a standard laptop.',
+      c2_tag:'Dynamo · Python',
+      c3_h3:'Transparent AI & auditing',
+      c3_p:'Connecting LLMs and interpretable machine learning to BIM schedules and energy workflows—with deterministic checks so the architect stays in control.',
+      c3_tag:'AI · Verification',
+      s2_pill:'Sheet 02 — Format',
+      s2_h2:'How the cohort runs',
+      s2_p:'Built for working architects, BIM coordinators, and researchers. Full dates and session details are issued to admitted applicants.',
+      col1_h3:'In preparation',
+      col1_sub:'Shared upon admission',
+      r1_b:'Detailed curriculum & calendar',
+      r1_d:'Full session breakdown, schedule, and registration details sent directly to registered applicants.',
+      r2_b:'Guided live sessions',
+      r2_d:'Hands-on walkthroughs building real Revit, Dynamo, and Python tools from scratch.',
+      r3_b:'Applied capstone check',
+      r3_d:'Individual feedback on a practical automation or AI workflow tailored to your practice.',
+      col2_h3:'Student workspace',
+      col2_sub:'Gated · Admitted cohort',
+      r4_b:'Illustrated method sheets',
+      r4_d:'Step-by-step architectural and technical notes for every session.',
+      r5_b:'Clean Revit & Dynamo starter files',
+      r5_d:'Structured reference models and PythonNet3 templates ready to inspect.',
+      r6_b:'Reproducible Python scripts',
+      r6_d:'Modular code for schedule auditing, data extraction, and interpretable ML.',
+      ft_h3:'Course updates by email',
+      ft_p:'One email when cohort dates open or a programme brief is issued. Nothing else.',
+      ft_btn:'Subscribe',
+      ft_col1:'Initiative',
+      ft_col2:'Contact',
+      ft_mail:'Email the initiative',
+      ft_tagline:'Open by default · Human-authored architecture',
+      m_pill:'Cohort Workspace · Gated',
+      m_h3:'Student Portal',
+      m_p:'Enter your registered cohort email address to access method sheets, Revit starter files, and Python scripts.',
+      m_btn:'Verify & Enter Workspace',
+      m_ok:'Access verified · Cohort 01 Workspace',
+      dl1_desc:'Parameter hygiene & schedule structuring',
+      dl2_desc:'Reference architectural model & shared parameters',
+      dl3_desc:'PythonNet3 deterministic model audit template',
+      dl_btn:'Download ↓',
+      m_foot:'Not enrolled yet?',
+      m_jump:'Request the programme brief →'
+    },
+    fr:{
+      nav_focus:'Axes',
+      nav_format:'Format',
+      nav_apply:'Candidater',
+      nav_main:'Site principal ↗',
+      nav_portal:'Portail Étudiant',
+      hero_pill1:'Feuille 00 — Formation',
+      hero_pill2:'Ateliers Appliqués · BIM, Python & IA',
+      hero_h1:'Des flux de travail concrets pour l’architecture computationnelle.',
+      hero_lede1:'Des formations en ligne en petits groupes proposées par la <b style="color:var(--ink)">Built Environment AI Initiative</b>. Nous accompagnons les architectes et praticiens BIM dans la structuration des données du bâtiment, l’automatisation de Revit avec Dynamo et Python, et la conception de flux d’IA transparents et vérifiables.',
+      hero_lede2:'Le calendrier de la prochaine cohorte et le programme détaillé sont en cours de finalisation et transmis directement aux candidats admis. Manifestez votre intérêt ci-dessous pour recevoir la note de programme dès sa publication.',
+      hero_cta1:'Demander une invitation',
+      hero_cta2:'Portail Étudiant',
+      hero_status:'Cohorte — <b style="color:var(--ink)">En préparation</b> &nbsp;·&nbsp; Format — <b style="color:var(--ink)">Sessions en direct &amp; ateliers code</b>',
+      seg_0:'01 Données BIM',
+      seg_1:'02 Dynamo + Py',
+      seg_2:'03 Audit & IA',
+      lbl_1:'Schéma BIM',
+      lbl_2:'Scripts clairs',
+      lbl_3:'Contrôle humain',
+      stage_hint:'Sélectionnez un niveau pour inspecter le flux.',
+      fb_pill:'Appliqué · Revit 2027',
+      fb_text:'Des paramètres BIM structurés aux outils déterministes Python & IA.',
+      notch:'Cohorte 01 · En préparation',
+      apply_h2:'Recevoir la note de programme.',
+      apply_p:'Les cohortes sont volontairement restreintes afin que chaque participant travaille directement sur de vrais modèles BIM et scripts. Indiquez votre e-mail et votre profil pour recevoir en priorité le programme complet et les dates.',
+      lbl_email:'E-mail',
+      lbl_role:'Profil',
+      role_0:'Architecte / Concepteur',
+      role_1:'Coordinateur BIM / Ingénieur',
+      role_2:'Chercheur / Doctorant ou Master',
+      apply_btn:'Rejoindre la liste d’intérêt',
+      apply_mail:'Écrire directement ↗',
+      q1_short:'Contenu de la formation',
+      q1_full:'Le programme détaillé et les dates sont envoyés directement aux candidats inscrits avant l’ouverture des inscriptions.',
+      q1_b0:'Données BIM',
+      q1_b1:'Dynamo & Python',
+      q1_b2:'IA & Audit',
+      q1_foot:'Note de programme · Transmise après examen',
+      q2_short:'Prérequis & configuration',
+      q2_full:'Déplacez le curseur selon votre expérience computationnelle actuelle :',
+      q2_foot:'Poste : Ordinateur portable standard · Revit 2027 + Python',
+      q3_short:'Supports & espace de travail',
+      q3_full:'Comment sont diffusés les ressources et gabarits de la cohorte :',
+      q3_ans:'Les participants admis accèdent au Portail Étudiant réunissant fiches méthodologiques illustrées, fichiers de départ Revit structurés, graphes Dynamo et scripts Python modulaires pour chaque séance.',
+      q3_foot:'Portail Étudiant · Ouvert à la cohorte admise',
+      s1_pill:'Feuille 01 — Axes',
+      s1_h2:'Trois piliers fondamentaux',
+      s1_p:'Une progression structurée allant de la donnée BIM propre à l’automatisation vérifiable et à l’apprentissage automatique explicable.',
+      c1_h3:'Données BIM structurées',
+      c1_p:'Schémas de paramètres clairs, nomenclatures et rigueur de modélisation sous Revit afin que la géométrie devienne une donnée fiable avant toute automatisation.',
+      c1_tag:'Revit · Schémas',
+      c2_h3:'Automatisation Dynamo & Python',
+      c2_p:'Dépasser les graphes visuels complexes pour écrire des nœuds PythonNet3 lisibles et des scripts légers exécutables sur un ordinateur portable standard.',
+      c2_tag:'Dynamo · Python',
+      c3_h3:'IA transparente & audit',
+      c3_p:'Relier les LLM et le machine learning interprétable aux nomenclatures BIM et à la simulation énergétique — avec des contrôles déterministes pour garder la main.',
+      c3_tag:'IA · Vérification',
+      s2_pill:'Feuille 02 — Format',
+      s2_h2:'Déroulement de la cohorte',
+      s2_p:'Conçu pour les architectes en pratique, coordinateurs BIM et chercheurs. Les dates complètes et le détail des séances sont transmis aux candidats admis.',
+      col1_h3:'En préparation',
+      col1_sub:'Transmis après admission',
+      r1_b:'Programme détaillé & calendrier',
+      r1_d:'Découpage complet des séances, dates et modalités d’inscription envoyés directement aux candidats inscrits.',
+      r2_b:'Séances pratiques en direct',
+      r2_d:'Démonstrations pas à pas pour concevoir de vrais outils Revit, Dynamo et Python de zéro.',
+      r3_b:'Revue d’application finale',
+      r3_d:'Retour individualisé sur un flux d’automatisation ou d’IA adapté à votre pratique.',
+      col2_h3:'Espace étudiant',
+      col2_sub:'Réservé · Cohorte admise',
+      r4_b:'Fiches méthodologiques illustrées',
+      r4_d:'Notes architecturales et techniques étape par étape pour chaque séance.',
+      r5_b:'Fichiers de départ Revit & Dynamo',
+      r5_d:'Modèles de référence structurés et gabarits PythonNet3 prêts à inspecter.',
+      r6_b:'Scripts Python reproductibles',
+      r6_d:'Code modulaire pour l’audit de nomenclatures, l’extraction de données et le ML interprétable.',
+      ft_h3:'Actualités des cours par e-mail',
+      ft_p:'Un seul message lors de l’ouverture des dates ou de la publication d’une note de programme. Rien de plus.',
+      ft_btn:'S’abonner',
+      ft_col1:'Initiative',
+      ft_col2:'Contact',
+      ft_mail:'Écrire à l’initiative',
+      ft_tagline:'Ouvert par défaut · Architecture maîtrisée par l’humain',
+      m_pill:'Espace Cohorte · Réservé',
+      m_h3:'Portail Étudiant',
+      m_p:'Saisissez l’adresse e-mail enregistrée pour votre cohorte afin d’accéder aux fiches méthodologiques, fichiers Revit et scripts Python.',
+      m_btn:'Vérifier & Accéder à l’espace',
+      m_ok:'Accès vérifié · Espace Cohorte 01',
+      dl1_desc:'Rigueur des paramètres & structuration des nomenclatures',
+      dl2_desc:'Modèle architectural de référence & paramètres partagés',
+      dl3_desc:'Gabarit d’audit déterministe PythonNet3',
+      dl_btn:'Télécharger ↓',
+      m_foot:'Pas encore inscrit ?',
+      m_jump:'Demander la note de programme →'
+    }
+  };
+
+  function seg(sel,fn){
+    $$(sel+' button').forEach(function(b){
+      b.addEventListener('click',function(){
+        $$(sel+' button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+        fn(b);
+      });
+    });
+  }
+
+  // Three-tier isometric architectural BIM -> Dynamo/Python -> Audit & AI SVG
+  var STAGE_COPY={
+    en:[
+      {m1:'RVT 2027',m2:'Structured',m3:'Verifiable',note:'01 BIM Data: Architectural massing, shared parameter schemas, and clean schedules structured inside Revit 2027.'},
+      {m1:'RVT 2027',m2:'PythonNet3',m3:'Verifiable',note:'02 Dynamo + Python: Visual graph logic paired with modular PythonNet3 scripts to query elements and automate checks.'},
+      {m1:'RVT 2027',m2:'PythonNet3',m3:'Audited',note:'03 Audit & AI: Interpretable ML and deterministic semantic diffs verify model changes while the architect decides.'}
+    ],
+    fr:[
+      {m1:'RVT 2027',m2:'Structuré',m3:'Vérifiable',note:'01 Données BIM : Volumétrie architecturale, schémas de paramètres partagés et nomenclatures structurées sous Revit 2027.'},
+      {m1:'RVT 2027',m2:'PythonNet3',m3:'Vérifiable',note:'02 Dynamo + Python : Logique nodale associée à des scripts PythonNet3 modulaires pour interroger et automatiser.'},
+      {m1:'RVT 2027',m2:'PythonNet3',m3:'Audité',note:'03 Audit & IA : Le ML interprétable et les audits sémantiques déterministes vérifient le modèle sous contrôle humain.'}
+    ]
+  };
+
+  function drawIso(m){
+    var s='',st='#0B0D14';
+    // Base architectural isometric volume (Tier 01: BIM Data)
+    s+='<polygon points="170,74 274,126 170,178 66,126" fill="'+(m===0?'#FFFFFF':'#E4E8F1')+'" stroke="'+st+'" stroke-width="1.4" stroke-linejoin="round"/>';
+    s+='<polygon points="66,126 170,178 170,236 66,184" fill="#F4F6FB" stroke="'+st+'" stroke-width="1.4" stroke-linejoin="round"/>';
+    s+='<polygon points="170,178 274,126 274,184 170,236" fill="#DDE2F0" stroke="'+st+'" stroke-width="1.4" stroke-linejoin="round"/>';
+
+    // Facade glazing / schedule bays
+    var L=function(u,v){return[66+104*u,126+52*u+58*v]};
+    var R=function(u,v){return[170+104*u,178-52*u+58*v]};
+    function q(f,u0,v0,u1,v1){return[f(u0,v0),f(u1,v0),f(u1,v1),f(u0,v1)].map(function(p){return p.join(',')}).join(' ')}
+    var bayFill=m===0?'#2230E8':(m===1?'#0B0D14':'#F26A21');
+    var bayOp=m===0?'.82':(m===1?'.25':'.88');
+    for(var i=0;i<3;i++){
+      var u=.10+i*.30;
+      s+='<polygon points="'+q(L,u,.22,u+.21,.76)+'" fill="'+bayFill+'" fill-opacity="'+bayOp+'" stroke="'+st+'" stroke-width=".9"/>';
+    }
+    for(var j=0;j<2;j++){
+      var u2=.18+j*.40;
+      s+='<polygon points="'+q(R,u2,.22,u2+.22,.76)+'" fill="'+(m===2?'#2230E8':bayFill)+'" fill-opacity="'+(m===2?'.75':bayOp)+'" stroke="'+st+'" stroke-width=".9"/>';
+    }
+
+    // Tier 02 floating plane: Dynamo + Python parametric grid
+    var y2=m>=1?50:58;
+    var op2=m===1?1:(m===2?.88:.42);
+    s+='<g opacity="'+op2+'">';
+    s+='<polygon points="170,'+y2+' 256,'+(y2+43)+' 170,'+(y2+86)+' 84,'+(y2+43)+'" fill="'+(m===1?'#A9B2F5':'#FFFFFF')+'" stroke="'+st+'" stroke-width="1.3" stroke-linejoin="round"/>';
+    s+='<line x1="127" y1="'+(y2+21.5)+'" x2="213" y2="'+(y2+64.5)+'" stroke="#2230E8" stroke-width="1.2"/>';
+    s+='<line x1="213" y1="'+(y2+21.5)+'" x2="127" y2="'+(y2+64.5)+'" stroke="#2230E8" stroke-width="1.2"/>';
+    s+='<circle cx="170" cy="'+(y2+43)+'" r="4.5" fill="#F26A21" stroke="'+st+'" stroke-width="1.1"/>';
+    s+='<circle cx="127" cy="'+(y2+21.5)+'" r="3" fill="#2230E8"/>';
+    s+='<circle cx="213" cy="'+(y2+21.5)+'" r="3" fill="#2230E8"/>';
+    s+='<circle cx="127" cy="'+(y2+64.5)+'" r="3" fill="#2230E8"/>';
+    s+='<circle cx="213" cy="'+(y2+64.5)+'" r="3" fill="#2230E8"/>';
+    s+='</g>';
+
+    // Tier 03 floating verification & attribution plane: Audit & AI
+    var y3=m===2?16:24;
+    var op3=m===2?1:.34;
+    s+='<g opacity="'+op3+'">';
+    s+='<polygon points="170,'+y3+' 234,'+(y3+32)+' 170,'+(y3+64)+' 106,'+(y3+32)+'" fill="'+(m===2?'#0B0D14':'#FFFFFF')+'" stroke="'+st+'" stroke-width="1.3" stroke-linejoin="round"/>';
+    s+='<circle cx="170" cy="'+(y3+32)+'" r="5.5" fill="#F26A21"/>';
+    if(m===2){
+      s+='<line x1="170" y1="'+(y3+32)+'" x2="170" y2="126" stroke="#F26A21" stroke-width="1.4" stroke-dasharray="3 3"/>';
+    }
+    s+='</g>';
+
+    $('#iso').innerHTML=s;
+    var d=STAGE_COPY[lang][m];
+    $('#m1').textContent=d.m1;
+    $('#m2').textContent=d.m2;
+    $('#m3').textContent=d.m3;
+    $('#isoNote').textContent=d.note;
+  }
+
+  seg('#isoSeg',function(b){state.m=+b.dataset.m;drawIso(state.m)});
+
+  // Accordion Q1, Q2, Q3
+  var items=$$('.call .qs li');
+  items.forEach(function(li){
+    var b=li.querySelector('.qh');
+    b.addEventListener('click',function(){
+      var was=li.classList.contains('open');
+      items.forEach(function(x){x.classList.remove('open');x.querySelector('.qh').setAttribute('aria-expanded','false')});
+      if(!was){li.classList.add('open');b.setAttribute('aria-expanded','true')}
+    });
+  });
+
+  // Q1 interactive pillar pills
+  var Q1_COPY={
+    en:[
+      'BIM Data: Participants structure Revit parameter schemas, shared parameters, and clean schedules so geometry is machine-readable before automation begins.',
+      'Dynamo & Python: Participants translate repetitive graph logic into readable PythonNet3 nodes and modular scripts running locally on a standard laptop.',
+      'AI & Auditing: Participants connect LLMs and interpretable ML models to BIM schedules with deterministic semantic diffs so the architect verifies every change.'
+    ],
+    fr:[
+      'Données BIM : Structuration des schémas de paramètres Revit, des paramètres partagés et des nomenclatures propres avant toute automatisation.',
+      'Dynamo & Python : Traduction des graphes répétitifs en nœuds PythonNet3 lisibles et scripts modulaires exécutés localement sur portable.',
+      'IA & Audit : Connexion des LLM et du ML interprétable aux nomenclatures BIM avec audits sémantiques déterministes sous contrôle de l’architecte.'
+    ]
+  };
+  function renderQ1(){$('#n1').textContent=Q1_COPY[lang][state.q1]}
+  seg('#w1',function(b){state.q1=+b.dataset.k;renderQ1()});
+
+  // Q2 interactive experience slider (0 to 2)
+  var Q2_COPY={
+    en:[
+      {w:38,txt:'Architect / No code · No prior programming background required. We start from architectural modeling concepts in Revit and build Python literacy step by step.'},
+      {w:70,txt:'Revit & Dynamo user · Ideal transition from visual node graphs to clean PythonNet3 scripting, parameter auditing, and structured data pipelines.'},
+      {w:100,txt:'Python / Script user · Direct focus on BIM semantic verification, deterministic model diffs, and explainable ML integration on a standard laptop.'}
+    ],
+    fr:[
+      {w:38,txt:'Architecte / Sans code · Aucun prérequis en programmation. Nous partons de la modélisation sous Revit pour introduire Python étape par étape.'},
+      {w:70,txt:'Utilisateur Revit & Dynamo · Transition idéale des graphes visuels vers des scripts PythonNet3 propres et des flux de données structurés.'},
+      {w:100,txt:'Utilisateur Python / Scripts · Approfondissement sur la vérification sémantique BIM, les diffs déterministes et l’intégration du ML explicable.'}
+    ]
+  };
+  function renderQ2(){
+    state.q2=+$('#r2').value;
+    var item=Q2_COPY[lang][state.q2];
+    $('#b2').style.width=item.w+'%';
+    $('#n2').textContent=item.txt;
+  }
+  $('#r2').addEventListener('input',renderQ2);
+
+  // Bilingual switch
+  function setLang(l){
+    lang=l;
+    document.documentElement.lang=l;
+    document.documentElement.setAttribute('data-l',l);
+    $$('.lang-seg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l)});
+    var dict=I18N[l];
+    $$('[data-i18n]').forEach(function(el){
+      var k=el.getAttribute('data-i18n');
+      if(dict[k])el.innerHTML=dict[k];
+    });
+    drawIso(state.m);
+    renderQ1();
+    renderQ2();
+  }
+  $$('.lang-seg button').forEach(function(b){
+    b.addEventListener('click',function(){setLang(b.dataset.lang)});
+  });
+
+  // Interest list form (#applyForm)
+  $('#applyForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var em=$('#applyEmail').value.trim();
+    var role=$('#applyRole').value;
+    $('#applyMsg').textContent=lang==='en'
+      ? 'Opening your email app to register '+em+' ('+role+'). You will receive the programme brief and dates once released.'
+      : 'Ouverture de votre messagerie pour enregistrer '+em+' ('+role+'). Vous recevrez la note de programme et les dates dès leur publication.';
+    var subj=encodeURIComponent('Courses — Programme Brief Request ('+role+')');
+    var body=encodeURIComponent('Please add me to the Cohort 01 interest list to receive the programme brief and dates:\n\nEmail: '+em+'\nBackground: '+role);
+    window.location.href='mailto:contact@built-environment-ai.org?subject='+subj+'&body='+body;
+  });
+
+  // Footer updates subscription
+  $('#sub').addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=$('#subEmail').value.trim();
+    $('#subMsg').textContent=lang==='en'
+      ? 'Opening your email app. Send the message to finish subscribing.'
+      : 'Ouverture de votre messagerie. Envoyez le message pour finaliser l’inscription.';
+    window.location.href='mailto:contact@built-environment-ai.org?subject='+encodeURIComponent('Subscribe to course updates')+'&body='+encodeURIComponent('Please add this address to course update emails: '+v);
+  });
+
+  // Gated Student Portal Modal
+  var modal=$('#portalModal');
+  function openModal(){
+    modal.hidden=false;
+    $('#portalNote').hidden=true;
+    $('#portalUnlocked').hidden=true;
+    $('#dlStatus').textContent='';
+    $('#portalInput').focus();
+  }
+  function closeModal(){modal.hidden=true}
+
+  $('#openPortalNav').addEventListener('click',openModal);
+  $('#openPortalHero').addEventListener('click',openModal);
+  $('#openPortalFoot').addEventListener('click',openModal);
+  $('#closePortalBtn').addEventListener('click',closeModal);
+  $('#jumpApplyBtn').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeModal()});
+
+  $('#portalForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=$('#portalInput').value.trim().toLowerCase();
+    var note=$('#portalNote');
+    var unlocked=$('#portalUnlocked');
+    if(val==='contact@built-environment-ai.org'||val==='cohort01'){
+      note.hidden=true;
+      unlocked.hidden=false;
+    }else{
+      unlocked.hidden=true;
+      note.hidden=false;
+      note.textContent=lang==='en'
+        ? 'Access to the Student Portal is reserved for admitted cohort participants. Join the interest list to receive the programme brief and enrollment details.'
+        : 'L’accès au Portail Étudiant est réservé aux participants admis à la cohorte. Rejoignez la liste d’intérêt pour recevoir la note de programme et les modalités d’inscription.';
+    }
+  });
+
+  $$('.dl-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var fname=btn.getAttribute('data-file');
+      $('#dlStatus').textContent=lang==='en'
+        ? 'Prepared workspace package: '+fname+' (preview mode).'
+        : 'Package préparé : '+fname+' (mode aperçu).';
+    });
+  });
+
+  // Initial render
+  drawIso(0);
+  renderQ1();
+  renderQ2();
+})();
+</script>
+<script>
+/* Scroll reveals matching built-environment-ai.org */
+(function(){
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var els=document.querySelectorAll('.call .frame,.call .qs li,.head,.card,.cols>div>h3,.cols>div>p,.row,.ftop>div');
+  function done(el){el.classList.remove('rv','rv-in');el.style.removeProperty('--d')}
+  function show(el,delay){
+    if(!el.classList.contains('rv')||el.classList.contains('rv-in'))return;
+    io.unobserve(el);
+    el.style.setProperty('--d',delay+'ms');
+    el.addEventListener('animationend',function end(e){
+      if(e.target!==el)return;
+      el.removeEventListener('animationend',end);done(el);
+    });
+    el.classList.add('rv-in');
+  }
+  var io=new IntersectionObserver(function(entries){
+    var n=0;
+    entries.forEach(function(e){if(e.isIntersecting)show(e.target,Math.min(n++,4)*70)});
+  },{rootMargin:'0px 0px -32px 0px'});
+  Array.prototype.forEach.call(els,function(el){el.classList.add('rv');io.observe(el)});
+  document.addEventListener('focusin',function(e){var el=e.target.closest('.rv');if(el){io.unobserve(el);done(el)}});
+})();
+</script>
+<script>
+/* Header turns to glass after the first few pixels of scroll */
+(function(){
+  if(!('IntersectionObserver' in window))return;
+  var nav=document.querySelector('.nav'),s=document.createElement('div');
+  s.setAttribute('aria-hidden','true');
+  s.style.cssText='position:absolute;top:0;left:0;width:1px;height:24px;pointer-events:none';
+  document.body.appendChild(s);
+  new IntersectionObserver(function(e){nav.classList.toggle('scrolled',!e[e.length-1].isIntersecting)}).observe(s);
+})();
+</script>
+</body>
+</html>
